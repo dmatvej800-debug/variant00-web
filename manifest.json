@@ -1,0 +1,9 @@
+{
+  "name": "Техника дома · V09",
+  "short_name": "Техника",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#EFF6FF",
+  "theme_color": "#1D4ED8"
+}
