@@ -1,0 +1,7 @@
+cd C:\Users\desktopDenisov\Desktop\variant00-web
+git init
+git config --global user.name "Ваше Имя"
+git config --global user.email "you@example.com"
+git add .
+git commit -m "Итоговый проект: каталог, форма, поиск, localStorage, PWA"
+git log --oneline
